@@ -1,4 +1,3 @@
-## Generování SSH
 > - může být nudné neustále vyplňovat informace při použití HTTP
 > - vygenerujeme SSH - jinak nemůžeme používat SSH metodu při klonování `permision denied`
 > - zeptá se nás na vytvoření "passphrase" - zapamatovat (bude to chtít při klonovaní)
