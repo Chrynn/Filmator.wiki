@@ -1,4 +1,3 @@
-# Filmátor
 > - úvodní dokumentace projektu
 > - pro orientaci v projektu **DOPORUČUJI PŘEČÍST**
 
