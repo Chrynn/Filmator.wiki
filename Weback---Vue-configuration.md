@@ -127,6 +127,10 @@ yarn add @symfony/webpack-encore vue vue-loader vue-template-compiler @vue/babel
 ```
 yarn add webpack-cli --dev
 ```
+- if webapck has not wanted version, update
+```
+npm update webpack
+```
 
 ## Webpack configuration
 
