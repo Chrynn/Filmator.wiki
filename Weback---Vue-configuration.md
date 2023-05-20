@@ -122,6 +122,9 @@ npm install -g npm@9.6.1
 ```
 yarn add @symfony/webpack-encore vue vue-loader vue-template-compiler @vue/babel-preset-app
 ```
+> - [webpack encore](https://www.npmjs.com/package/@symfony/webpack-encore) - simpler way to integrate Webpack into your application
+> - vue - vue
+> - [vue-loader](https://vue-loader.vuejs.org/#what-is-vue-loader) - loader for webpack that allows you to author Vue components in a format called Single-File Components
 
 - install [Webpack CLI](https://www.npmjs.com/package/webpack-cli) (set of commands for webpack)
 ```
