@@ -27,7 +27,7 @@ Vue.compontent("v-login-form", {
 
 Firstly we need to implement Node technology.
 
-### Node implementation 
+### Node configuration
 
 `.docker/node/Dockerfile`
 
@@ -128,7 +128,7 @@ yarn add @symfony/webpack-encore vue vue-loader vue-template-compiler @vue/babel
 yarn add webpack-cli --dev
 ```
 
-### Configuration
+### Webpack configuration
 
 `webpack.config.js`
 - create Webpack configuration file
