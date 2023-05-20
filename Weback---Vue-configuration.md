@@ -1,4 +1,7 @@
-Vue needs Webpack for option of creating `.Vue` files, otherwise you have to write it as string to javascript file (viz. example)
+Vue needs Webpack for option of creating `.Vue` files, otherwise you have to write it as string to javascript file
+
+> example
+
 ```javascript
 Vue.compontent("v-login-form", {
     data: () => ({
