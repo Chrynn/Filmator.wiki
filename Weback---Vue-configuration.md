@@ -136,8 +136,6 @@ npm i webpack-cli
 `webpack.config.js`
 - create Webpack configuration file
 
-> Encore - just simpler webpack configuration
-
 ```javascript
 const Encore = require('@symfony/webpack-encore'); // encore implementation
 
@@ -149,7 +147,7 @@ if (!Encore.isRuntimeEnvironmentConfigured()) {
 // compiled files are stored at
 Encore
     .disableSingleRuntimeChunk() // webpack has (short) runtime 
-    .setOutputPath('../public/build') // development (docker)
+    .setOutputPath('./www/build') // development (docker)
     .setPublicPath('/build') // production (server)
     .addEntry('main', './www/main.js') // Vue initialization file
     .enableVueLoader(() => {}, { runtimeCompilerBuild: true }) // enable v-loader
