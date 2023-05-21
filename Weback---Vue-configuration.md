@@ -191,7 +191,7 @@ new Vue({}).$mount("#vue-mount");
 - it will create compiled files to defined folder
 
 ```
-webpack-cli
+npx webpack-cli
 ```
 
 
