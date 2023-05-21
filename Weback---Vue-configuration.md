@@ -107,33 +107,22 @@ make exec:node
 npm init
 ```
 
-- install [yarn](https://yarnpkg.com/getting-started)
-- check if has been installed properly with `yarn --version` or simple `yarn -v`
+- install [webpack-encore](https://www.npmjs.com/package/@symfony/webpack-encore)
+> - simpler way to integrate Webpack into your application
 ```
-npm install --global yarn --force
-```
-
-- if you do not have latest node version - update it asap (as soon as possible)
-```
-npm install -g npm@9.6.1
+npm i @symfony/webpack-encore
 ```
 
-- install [Webpack encore](https://symfony.com/doc/current/frontend.html) & [Vue](https://vuejs.org/) + loader, template compiler, babel
+- install [vue-loader](https://vue-loader.vuejs.org/#what-is-vue-loader)
+> loader for webpack that allows you to author Vue components in a format called Single-File Components
 ```
-yarn add @symfony/webpack-encore vue vue-loader vue-template-compiler @vue/babel-preset-app
+npm i vue
 ```
-> - [webpack-encore](https://www.npmjs.com/package/@symfony/webpack-encore) - simpler way to integrate Webpack into your application
-> - [vue](https://www.npmjs.com/package/vue) - vue
-> - [vue-loader](https://vue-loader.vuejs.org/#what-is-vue-loader) - loader for webpack that allows you to author Vue components in a format called Single-File Components
-> - [babel-preset-app](https://www.npmjs.com/package/@vue/babel-preset-app) - default Babel preset used in all Vue CLI projects
 
-- install [Webpack CLI](https://www.npmjs.com/package/webpack-cli) (set of commands for webpack)
+- install [Webpack CLI](https://www.npmjs.com/package/webpack-cli)
+> - set of commands for webpack
 ```
-yarn add webpack-cli --dev
-```
-- if webapck has not wanted version, update
-```
-npm update webpack
+npm i webpack-cli
 ```
 
 ## Webpack configuration
