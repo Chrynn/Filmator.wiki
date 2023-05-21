@@ -187,7 +187,7 @@ new Vue({}).$mount("#vue-mount");
 npx webpack-cli
 ```
 
-- start webpack compilaation server
+- start webpack compilation server
 ```
 npx webpack-cli --watch
 ```
