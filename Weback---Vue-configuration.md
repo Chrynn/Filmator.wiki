@@ -107,13 +107,14 @@ make exec:node
 npm init
 ```
 
-- install [webpack-encore](https://www.npmjs.com/package/@symfony/webpack-encore)
+- install [Webpack encore](https://www.npmjs.com/package/@symfony/webpack-encore)
+- it will create `node_modules` folder, add it to `.gitignore` file
 > - simpler way to integrate Webpack into your application
 ```
 npm i @symfony/webpack-encore
 ```
 
-- install [vue-loader](https://www.npmjs.com/package/vue-loader)
+- install [Vue loader](https://www.npmjs.com/package/vue-loader)
 > loader for webpack that allows you to author Vue components in a format called Single-File Components
 ```
 npm i vue
