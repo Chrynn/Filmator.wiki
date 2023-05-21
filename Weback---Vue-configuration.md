@@ -113,7 +113,7 @@ npm init
 npm i @symfony/webpack-encore
 ```
 
-- install [vue-loader](https://vue-loader.vuejs.org/#what-is-vue-loader)
+- install [vue-loader](https://www.npmjs.com/package/vue-loader)
 > loader for webpack that allows you to author Vue components in a format called Single-File Components
 ```
 npm i vue
