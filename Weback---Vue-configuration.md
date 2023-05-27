@@ -162,10 +162,29 @@ module.exports = Encore.getWebpackConfig();
 `www/main.js`
 - create Vue configuration file
 
+> For Vue 2
 ```javascript
 import Vue from "vue";
+import test from '../app/components/test.vue';
 
-new Vue({}).$mount("#vue-mount");
+new Vue({
+    components: {
+        test
+    }
+}).$mount("#vue-mount");
+```
+> For Vue 3
+```javascript
+import {createApp} from 'vue/dist/vue.esm-bundler';
+import Test from '../../app/components/test.vue';
+
+document.addEventListener('DOMContentLoaded', (e) => {
+    const app = createApp({});
+
+    app.component('test', Test);
+
+    app.mount('#app');
+});
 ```
 
 `@layout.latte`
